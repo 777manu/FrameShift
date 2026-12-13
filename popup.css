@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body {
+  width: 300px;
+  margin: 0;
+  color: #eef2f8;
+  background: #171a20;
+  font: 13px/1.45 system-ui, sans-serif;
+}
+main { padding: 17px; }
+h1 { margin: 0; font-size: 18px; }
